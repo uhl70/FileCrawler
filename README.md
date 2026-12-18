@@ -1,7 +1,8 @@
 ![Icon](https://github.com/uhl70/FileCrawler/blob/main/FileCrawlerIconKlein.png)
 
-# FileCrawler v1.3.7 Beta
+# FileCrawler v1.3.8 Beta
 
+- **Skalierung für Monitore mit unterschiedlicher DPI angepasst**
 - Paralleles Einlesen von Verzeichnissen, wobei Ordner auch ausgeschlossen werden können
 - Multithreaded Suche von Dateien und/oder Ordnern, Sortieren von Ergebnissen
 - **NEU Dateitypgrupppen** können selbst definiert und als Filter genommen werden
@@ -18,7 +19,7 @@
 Lauffähig unter Windows 7, 10, 11 64-Bit
 
 Download hier bei
-[GitHub](https://github.com/uhl70/FileCrawler/releases/tag/v1.3.7-Beta)
+[GitHub](https://github.com/uhl70/FileCrawler/releases/tag/v1.3.8-Beta)
 oder bei
 [Heise](https://www.heise.de/download/product/filecrawler)
 
