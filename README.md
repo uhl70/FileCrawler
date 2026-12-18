@@ -41,4 +41,4 @@ nicht für Schäden, die direkt oder indirekt durch die Nutzung dieser Software 
 Kontakt:
 filecrawler@np-doc.de
 
-Stand: August 2026
+Stand: Dezember 2026
